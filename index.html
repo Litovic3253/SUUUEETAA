@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>SUUUEETAA | Автоспорт Ростов</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header" id="mainHeader">
+      <div class="nav-container">
+        <div class="logo">SUUUEETAA</div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+          ☰
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#home" class="nav-item" data-section="home">Главная</a>
+          </li>
+          <li>
+            <a href="#news" class="nav-item" data-section="news">Новости</a>
+          </li>
+          <li>
+            <a href="#albums" class="nav-item" data-section="albums">Альбомы</a>
+          </li>
+          <li>
+            <a href="#contacts" class="nav-item" data-section="contacts"
+              >Контакты</a
+            >
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <!-- Главная секция -->
+      <section id="home" class="home">
+        <div class="hero">
+          <h1>SUUUEETAA NEWS</h1>
+          <p class="hero-subtitle">Автоспорт в сердце Ростова</p>
+          <div class="events-grid-hero">
+            <span class="event-badge">RDC</span>
+            <span class="event-badge">WRDC</span>
+            <span class="event-badge">Rostov Race</span>
+            <span class="event-badge">DRDC</span>
+            <span class="event-badge">Lite Drift</span>
+          </div>
+          <p class="hero-description">
+            Мероприятия освещаются в Ростове: драйв, эмоции и лучшие моменты
+            автоспорта
+          </p>
+          <button class="btn-primary" id="exploreNewsBtn">
+            Смотреть новости →
+          </button>
+        </div>
+      </section>
+
+      <!-- Новости секция -->
+      <section id="news" class="news-section">
+        <div class="section-header">
+          <h2>Новости</h2>
+          <div class="accent-line"></div>
+          <p>Актуальные события и репортажи с трасс Ростова</p>
+        </div>
+        <div class="news-grid" id="newsGrid">
+          <!-- новости будут загружены через JS -->
+        </div>
+      </section>
+
+      <!-- Альбомы секция -->
+      <section id="albums" class="albums-section">
+        <div class="section-header">
+          <h2>Альбомы</h2>
+          <div class="accent-line"></div>
+          <p>
+            Лучшие кадры с мероприятий: RDC, WRDC, Rostov Race, DRDC, Lite Drift
+          </p>
+        </div>
+        <div class="albums-grid" id="albumsGrid">
+          <!-- альбомы будут загружены через JS -->
+        </div>
+      </section>
+
+      <!-- Контакты секция -->
+      <section id="contacts" class="contacts-section">
+        <div class="section-header">
+          <h2>Контакты</h2>
+          <div class="accent-line"></div>
+          <p>Свяжитесь с нами по вопросам сотрудничества и освещения</p>
+        </div>
+        <div class="contacts-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <span>mpavlukevic@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📱</span>
+              <span>+7 (919) 896-28-18</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <span>Ростов-на-Дону</span>
+            </div>
+            <div class="contact-social">
+              <span class="social-icon">📷</span>
+              <span class="social-icon">🎥</span>
+              <span class="social-icon">💬</span>
+            </div>
+          </div>
+          <div class="contact-map">
+            <div class="map-placeholder">
+              <p>📍 Ростов-на-Дону — центр автоспорта Юга России</p>
+              <div class="accent-line-small"></div>
+              <p class="map-desc">
+                RDC | WRDC | Rostov Race | DRDC | Lite Drift
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        © 2026 SUUUEETAA — Автоспорт Ростов. Все мероприятия освещаются на
+        месте.
+      </p>
+      <p class="footer-events">RDC | WRDC | Rostov Race | DRDC</p>
+    </footer>
+
+    <!-- Модальное окно для просмотра альбома -->
+    <div id="albumModal" class="album-modal">
+      <div class="modal-overlay"></div>
+      <div class="modal-container">
+        <div class="modal-header">
+          <h2 id="modalTitle">Название альбома</h2>
+          <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-content" id="modalContent">
+          <!-- Здесь будет сетка фотографий -->
+        </div>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
