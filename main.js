@@ -6,7 +6,7 @@ const newsData = [
     event: "RDC",
     shortDesc:
       "В Ростове завершился 2 этап WRDC. Зрители не помещались на трибунах, напряжённая борьба и рекорды трассы. <br>1 место - Николай Туров, Nissan 350z. <br>2 место - Артур Денищич, ВАЗ 2107. <br>3 место - Валерий Фастовец, BMW E46 Compact.",
-    mainImage: "./img/WRDC1.JPG",
+    mainImage: "/img/WRDC1.JPG",
     fullText: [
       {
         type: "text",
@@ -15,7 +15,7 @@ const newsData = [
       },
       {
         type: "image",
-        src: "./img/WRDC5.JPG",
+        src: "/img/WRDC5.JPG",
         caption: "Подиум",
       },
       {
@@ -25,7 +25,7 @@ const newsData = [
       },
       {
         type: "image",
-        src: "./img/WRDC6.JPG",
+        src: "/img/WRDC6.JPG",
         caption: "Победитель 2 этапа WRDC — Алексей Соколов",
       },
       {
